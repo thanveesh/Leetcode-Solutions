@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/thanveesh/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
 | [1046-last-stone-weight](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1046-last-stone-weight) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
+| [1314-matrix-block-sum](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1314-matrix-block-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/thanveesh/Leetcode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/thanveesh/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
+| [1314-matrix-block-sum](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1314-matrix-block-sum) |
 | [2256-minimum-average-difference](https://github.com/thanveesh/Leetcode-Solutions/tree/master/2256-minimum-average-difference) |
 ## Binary Search
 |  |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/thanveesh/Leetcode-Solutions/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/thanveesh/Leetcode-Solutions/tree/master/0566-reshape-the-matrix) |
 | [0867-transpose-matrix](https://github.com/thanveesh/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
+| [1314-matrix-block-sum](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1314-matrix-block-sum) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/thanveesh/Leetcode-Solutions/tree/master/1572-matrix-diagonal-sum) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/thanveesh/Leetcode-Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
